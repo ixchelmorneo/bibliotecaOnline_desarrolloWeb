@@ -1,0 +1,36 @@
+/* src/components/Footer.css */
+
+/* ===== Block ===== */
+.footer {
+  background: linear-gradient(135deg, #2c3e50 0%, #1a252f 100%);
+  color: #fff;
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+  border-top: 3px solid #3498db;
+  width: 100%;
+}
+
+/* ===== Elements ===== */
+
+.footer__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.footer__content {
+  text-align: center;
+}
+
+.footer__copyright {
+  margin: 0;
+  color: #ecf0f1;
+  font-size: 0.95rem;
+}
+
+.footer__credits {
+  margin: 0.5rem 0 0 0;
+  color: #bdc3c7;
+  font-size: 0.85rem;
+  font-style: italic;
+}

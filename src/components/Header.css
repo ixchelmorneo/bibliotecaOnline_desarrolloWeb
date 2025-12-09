@@ -1,0 +1,158 @@
+/* =========================
+   BLOCK: HEADER
+========================= */
+.header {
+  background-color: #2c3e50;
+  color: #ffffff;
+  width: 100%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================
+   HEADER TOP
+========================= */
+.header__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+}
+
+/* Logo */
+.header__logo {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+/* =========================
+   SESSION / AUTH
+========================= */
+.header__session {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header__link {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.header__link:hover {
+  text-decoration: underline;
+}
+
+.header__user {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.header__logout {
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: none;
+  background-color: #c0392b;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.header__logout:hover {
+  background-color: #e74c3c;
+}
+
+/* =========================
+   NAVBAR (ELEMENT)
+========================= */
+.header__navbar {
+  display: flex;
+  gap: 20px;
+  padding: 10px 24px;
+  background-color: #3498db;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Navbar links */
+.header__nav-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  position: relative;
+}
+
+/* Hover underline effect */
+.header__nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: #f1c40f;
+  transition: width 0.25s ease;
+}
+
+.header__nav-link:hover::after {
+  width: 100%;
+}
+
+/* =========================
+   CART LINK MODIFIER
+========================= */
+.header__nav-link--cart {
+  font-weight: 600;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .header__top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .header__navbar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+ /* ===== Categorías (BookContext) ===== */
+
+.header__categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  padding: 8px 20px 10px;
+  background-color: #1f2a35;              /* franja oscura bajo el azul */
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.header__category-btn {
+  background-color: #444;
+  color: #fff;
+  border: 1px solid #555;
+  border-radius: 999px;                   /* forma de píldora */
+  padding: 4px 12px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease,
+    transform 0.1s ease, box-shadow 0.1s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  white-space: nowrap;
+}
+
+.header__category-btn:hover {
+  background-color: #f1c40f;
+  color: #000;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.35);
+}
+
+
+}
